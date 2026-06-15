@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Encryption security
+secret.key
+
+# Encrypted/Decrypted output files
+*.encrypted
+*.decrypted
+
+# OS generated files
+.DS_Store
+Thumbs.db
